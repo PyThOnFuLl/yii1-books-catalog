@@ -1,0 +1,10 @@
+.env
+vendor/
+protected/runtime/*
+!protected/runtime/.gitignore
+assets/*
+!assets/.gitignore
+images/*
+!images/.gitignore
+.idea/
+.osp/
